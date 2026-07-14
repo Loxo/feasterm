@@ -9,7 +9,7 @@ animations playing over and around it.
 Requires Rust and Cargo (https://rustup.rs).
 
 ```bash
-git clone https://github.com/<your-username>/feasterm.git
+git clone https://github.com/Loxo/feasterm.git
 cd feasterm
 cargo build --release
 ```
